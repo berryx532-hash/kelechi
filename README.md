@@ -1,0 +1,2 @@
+# kelechi
+setting up git
